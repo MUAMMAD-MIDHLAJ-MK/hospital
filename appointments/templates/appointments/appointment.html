@@ -1,0 +1,324 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment | Premium Hospital</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="{% static 'css/appointment.css' %}">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+
+<div class="container">
+
+<a class="navbar-brand fw-bold" href="/">
+<i class="fa-solid fa-hospital"></i>
+Premium Hospital
+</a>
+
+<button class="navbar-toggler"
+data-bs-toggle="collapse"
+data-bs-target="#menu">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="/">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="{% url 'departments_app:departments_list' %}">Departments</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link active" href="{% url 'appointments:appointment_home' %}">Appointment</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="{% url 'doctors:doctors_list' %}">Doctors</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="{% url 'contact:contact_view' %}">Contact</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- Hero -->
+
+<section class="hero">
+
+<div class="container">
+
+<div class="row align-items-center">
+
+<div class="col-lg-6">
+
+<h5>Premium Medical Services</h5>
+
+<h1>
+Book Your Appointment
+with Our Specialists
+</h1>
+
+<p>
+
+Our expert doctors provide world-class treatment
+using advanced medical technology.
+
+</p>
+
+<a href="#appointment"
+class="btn btn-primary btn-lg">
+
+Book Now
+
+</a>
+
+</div>
+
+<div class="col-lg-6 text-center">
+
+<img src="{% static 'images/appointment-banner.png' %}"
+class="img-fluid hero-image">
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Appointment -->
+
+<section id="appointment"
+class="appointment-section">
+
+<div class="container">
+
+<div class="row justify-content-center">
+
+<div class="col-lg-8">
+
+<div class="appointment-card">
+
+<h2 class="text-center mb-4">
+
+Book an Appointment
+
+</h2>
+
+<form>
+
+<div class="row">
+
+<div class="col-md-6 mb-3">
+
+<label>Full Name</label>
+
+<input
+type="text"
+class="form-control"
+placeholder="Enter your name">
+
+</div>
+
+<div class="col-md-6 mb-3">
+
+<label>Email</label>
+
+<input
+type="email"
+class="form-control"
+placeholder="Enter your email">
+
+</div>
+
+<div class="col-md-6 mb-3">
+
+<label>Phone</label>
+
+<input
+type="tel"
+class="form-control"
+placeholder="Phone Number">
+
+</div>
+
+<div class="col-md-6 mb-3">
+
+<label>Age</label>
+
+<input
+type="number"
+class="form-control">
+
+</div>
+
+<div class="col-md-6 mb-3">
+
+<label>Gender</label>
+
+<select class="form-select">
+
+<option>Select Gender</option>
+
+<option>Male</option>
+
+<option>Female</option>
+
+<option>Other</option>
+
+</select>
+
+</div>
+
+<div class="col-md-6 mb-3">
+
+<label>Department</label>
+
+<select class="form-select">
+
+<option>Choose Department</option>
+
+<option>Cardiology</option>
+
+<option>Neurology</option>
+
+<option>Eye Care</option>
+
+<option>ENT</option>
+
+<option>Orthopedics</option>
+
+<option>Dental Care</option>
+
+<option>Dermatology</option>
+
+</select>
+
+</div>
+
+<div class="col-md-6 mb-3">
+
+<label>Doctor</label>
+
+<select class="form-select">
+
+<option>Select Doctor</option>
+
+<option>Dr. John Smith</option>
+
+<option>Dr. Sarah Wilson</option>
+
+<option>Dr. David Lee</option>
+
+</select>
+
+</div>
+
+<div class="col-md-6 mb-3">
+
+<label>Appointment Date</label>
+
+<input
+type="date"
+class="form-control">
+
+</div>
+
+<div class="col-md-6 mb-3">
+
+<label>Preferred Time</label>
+
+<input
+type="time"
+class="form-control">
+
+</div>
+
+<div class="col-md-6 mb-3">
+
+<label>Blood Group</label>
+
+<select class="form-select">
+
+<option>Select</option>
+
+<option>A+</option>
+<option>A-</option>
+<option>B+</option>
+<option>B-</option>
+<option>AB+</option>
+<option>AB-</option>
+<option>O+</option>
+<option>O-</option>
+
+</select>
+
+</div>
+
+<div class="col-12 mb-3">
+
+<label>Symptoms</label>
+
+<textarea
+rows="5"
+class="form-control"
+placeholder="Describe your health problem"></textarea>
+
+</div>
+
+<div class="text-center">
+
+<button
+class="btn btn-book">
+
+Book Appointment
+
+</button>
+
+</div>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="{% static 'js/appointment.js' %}"></script>
+
+</body>
+</html>

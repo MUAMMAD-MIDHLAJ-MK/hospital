@@ -1,0 +1,237 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heart Care Center</title>
+
+<link rel="stylesheet" href="{% static 'css/departments/heart.css' %}">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+
+</head>
+<body>
+
+<!-- Header -->
+
+<header>
+
+<div class="logo">
+<i class="fa-solid fa-heart-pulse"></i>
+<h2>Heart Care Center</h2>
+</div>
+
+<nav>
+
+<a href="#">Home</a>
+<a href="{% url 'doctors:doctors_list' %}">Doctors</a>
+<a href="#">Facilities</a>
+<a href="{% url 'contact:contact_view' %}">Contact</a>
+
+</nav>
+
+</header>
+
+<!-- Hero -->
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Advanced Cardiac Care With Trusted Specialists</h1>
+
+<p>
+We provide world-class heart diagnosis, treatment,
+preventive cardiology, emergency care, and minimally invasive
+procedures with cutting-edge technology.
+</p>
+
+<button>Book Appointment</button>
+
+</div>
+
+<div class="hero-image">
+
+<img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=900" alt="Doctor">
+
+</div>
+
+</section>
+
+<!-- Services -->
+
+<section class="services">
+
+<h2>Heart Care Services</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<i class="fa-solid fa-heart-circle-check"></i>
+
+<h3>Heart Checkup</h3>
+
+<p>
+Complete heart health screening with ECG, Echo,
+Stress Test and Blood Analysis.
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-heart-pulse"></i>
+
+<h3>Cardiac Surgery</h3>
+
+<p>
+Advanced bypass surgery, valve replacement,
+and minimally invasive procedures.
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-truck-medical"></i>
+
+<h3>24/7 Emergency</h3>
+
+<p>
+Immediate emergency response for heart attacks,
+cardiac arrest and chest pain.
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-stethoscope"></i>
+
+<h3>Consultation</h3>
+
+<p>
+Meet experienced cardiologists for diagnosis,
+treatment and long-term heart care.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Doctors -->
+
+<section class="doctors">
+
+<h2>Our Specialists</h2>
+
+<div class="doctor-container">
+
+<div class="doctor">
+
+<img src="https://randomuser.me/api/portraits/men/41.jpg">
+
+<h3>Dr. John Thomas</h3>
+
+<p>Senior Cardiologist</p>
+
+</div>
+
+<div class="doctor">
+
+<img src="https://randomuser.me/api/portraits/women/65.jpg">
+
+<h3>Dr. Sarah Wilson</h3>
+
+<p>Heart Surgeon</p>
+
+</div>
+
+<div class="doctor">
+
+<img src="https://randomuser.me/api/portraits/men/55.jpg">
+
+<h3>Dr. David Joseph</h3>
+
+<p>Interventional Cardiologist</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Statistics -->
+
+<section class="stats">
+
+<div class="box">
+
+<h2>15+</h2>
+
+<p>Years Experience</p>
+
+</div>
+
+<div class="box">
+
+<h2>5000+</h2>
+
+<p>Happy Patients</p>
+
+</div>
+
+<div class="box">
+
+<h2>98%</h2>
+
+<p>Success Rate</p>
+
+</div>
+
+<div class="box">
+
+<h2>24/7</h2>
+
+<p>Emergency Care</p>
+
+</div>
+
+</section>
+
+<!-- Emergency -->
+
+<section class="emergency">
+
+<h2>Heart Emergency?</h2>
+
+<p>
+
+Chest pain, breathing difficulty or sudden collapse?
+Contact our emergency team immediately.
+
+</p>
+
+<button>Emergency Call</button>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<p>© 2026 Heart Care Center | Advanced Cardiology Hospital</p>
+
+</footer>
+
+</body>
+</html>

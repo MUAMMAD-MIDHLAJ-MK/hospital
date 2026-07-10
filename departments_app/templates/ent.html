@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENT Care | Hospital</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="ent.css">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins',sans-serif;
+        }
+
+        body{
+            background:#f5f9fc;
+            color:#333;
+        }
+
+        nav{
+            width:100%;
+            padding:18px 8%;
+            background:#00695c;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            position:sticky;
+            top:0;
+            z-index:100;
+        }
+
+        nav h2{
+            color:white;
+        }
+
+        nav ul{
+            display:flex;
+            list-style:none;
+        }
+
+        nav ul li{
+            margin-left:30px;
+        }
+
+        nav ul li a{
+            color:white;
+            text-decoration:none;
+            font-weight:500;
+        }
+
+        .hero{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:80px 8%;
+            background:linear-gradient(135deg,#009688,#26a69a);
+            color:white;
+            flex-wrap:wrap;
+        }
+
+        .hero-text{
+            flex:1;
+            min-width:320px;
+        }
+
+        .hero-text h1{
+            font-size:48px;
+            margin-bottom:20px;
+        }
+
+        .hero-text p{
+            font-size:18px;
+            line-height:30px;
+            margin-bottom:30px;
+        }
+
+        .btn{
+            padding:15px 35px;
+            background:white;
+            color:#00695c;
+            text-decoration:none;
+            border-radius:40px;
+            font-weight:bold;
+        }
+
+        .hero img{
+            width:450px;
+            max-width:100%;
+        }
+
+        section{
+            padding:80px 8%;
+        }
+
+        .title{
+            text-align:center;
+            margin-bottom:60px;
+        }
+
+        .title h2{
+            font-size:38px;
+            color:#00695c;
+        }
+
+        .cards{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:25px;
+        }
+
+        .card{
+            background:white;
+            border-radius:15px;
+            padding:30px;
+            box-shadow:0 8px 20px rgba(0,0,0,.1);
+            transition:.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-10px);
+        }
+
+        .card h3{
+            color:#009688;
+            margin-bottom:15px;
+        }
+
+        .symptoms{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+            gap:20px;
+        }
+
+        .symptom{
+            background:white;
+            padding:25px;
+            border-left:5px solid #009688;
+            border-radius:10px;
+        }
+
+        .doctor{
+            display:flex;
+            flex-wrap:wrap;
+            gap:40px;
+            align-items:center;
+        }
+
+        .doctor img{
+            width:320px;
+            border-radius:20px;
+        }
+
+        .doctor-text{
+            flex:1;
+        }
+
+        .doctor-text h2{
+            color:#00695c;
+            margin-bottom:20px;
+        }
+
+        .emergency{
+            background:#00695c;
+            color:white;
+            text-align:center;
+            padding:70px 20px;
+        }
+
+        .emergency h2{
+            font-size:38px;
+            margin-bottom:20px;
+        }
+
+        .emergency a{
+            display:inline-block;
+            margin-top:20px;
+            background:white;
+            color:#00695c;
+            padding:15px 35px;
+            border-radius:40px;
+            text-decoration:none;
+            font-weight:bold;
+        }
+
+        footer{
+            background:#003d36;
+            color:white;
+            text-align:center;
+            padding:25px;
+        }
+
+        @media(max-width:768px){
+
+            .hero{
+                text-align:center;
+            }
+
+            .hero img{
+                margin-top:40px;
+            }
+
+            .doctor{
+                text-align:center;
+            }
+
+            nav{
+                flex-direction:column;
+            }
+
+            nav ul{
+                margin-top:15px;
+            }
+
+        }
+
+    </style>
+
+</head>
+<body>
+
+<nav>
+
+<h2>Hospital Care</h2>
+
+<ul>
+<li><a href="/">Home</a></li>
+<li><a href="#">ENT</a></li>
+<li><a href="{% url 'doctors:doctors_list' %}">Doctors</a></li>
+<li><a href="{% url 'appointments:appointment_home' %}">Appointment</a></li>
+<li><a href="{% url 'contact:contact_view' %}">Contact</a></li>
+</ul>
+
+</nav>
+
+<div class="hero">
+
+<div class="hero-text">
+
+<h1>ENT Care Department</h1>
+
+<p>
+Expert diagnosis and treatment for Ear, Nose and Throat disorders using advanced
+technology and experienced ENT specialists.
+</p>
+
+<a href="#" class="btn">Book Appointment</a>
+
+</div>
+
+<img src="https://images.unsplash.com/photo-1584515933487-779824d29309?w=800" alt="ENT">
+
+</div>
+
+<section>
+
+<div class="title">
+<h2>Our ENT Services</h2>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h3>Ear Care</h3>
+<p>
+Treatment for hearing loss, ear infections, tinnitus,
+vertigo and balance disorders.
+</p>
+</div>
+
+<div class="card">
+<h3>Nose Care</h3>
+<p>
+Treatment for sinusitis, allergies,
+nasal blockage and nasal polyps.
+</p>
+</div>
+
+<div class="card">
+<h3>Throat Care</h3>
+<p>
+Management of sore throat,
+tonsillitis, voice disorders and swallowing problems.
+</p>
+</div>
+
+<div class="card">
+<h3>ENT Surgery</h3>
+<p>
+Advanced microscopic and endoscopic
+ENT surgical procedures.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section style="background:#eef8f8;">
+
+<div class="title">
+<h2>Common Symptoms</h2>
+</div>
+
+<div class="symptoms">
+
+<div class="symptom">
+✔ Ear Pain
+</div>
+
+<div class="symptom">
+✔ Hearing Loss
+</div>
+
+<div class="symptom">
+✔ Ringing in Ear
+</div>
+
+<div class="symptom">
+✔ Nasal Blockage
+</div>
+
+<div class="symptom">
+✔ Sinus Headache
+</div>
+
+<div class="symptom">
+✔ Frequent Sneezing
+</div>
+
+<div class="symptom">
+✔ Sore Throat
+</div>
+
+<div class="symptom">
+✔ Voice Change
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="doctor">
+
+<img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=700" alt="Doctor">
+
+<div class="doctor-text">
+
+<h2>Meet Our ENT Specialists</h2>
+
+<p>
+
+Our experienced ENT surgeons provide comprehensive care for adults and children using
+state-of-the-art diagnostic equipment and minimally invasive surgical techniques.
+
+</p>
+
+<br>
+
+<p>
+
+✔ Digital Hearing Test<br>
+✔ Nasal Endoscopy<br>
+✔ Allergy Evaluation<br>
+✔ Sinus Surgery<br>
+✔ Voice Disorder Treatment<br>
+✔ Pediatric ENT Care
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<div class="emergency">
+
+<h2>Need Immediate ENT Care?</h2>
+
+<p>
+Our emergency ENT specialists are available 24/7.
+</p>
+
+<a href="#">Call Now</a>
+
+</div>
+
+<footer>
+
+<p>
+© 2026 Hospital Management System | ENT Department | All Rights Reserved
+</p>
+
+</footer>
+
+</body>
+</html>

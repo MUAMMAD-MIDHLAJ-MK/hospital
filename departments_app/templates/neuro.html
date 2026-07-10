@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neurology Department | Hospital Management System</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins',sans-serif;
+        }
+
+        body{
+            background:#f5f9ff;
+            color:#333;
+        }
+
+        header{
+            background:linear-gradient(135deg,#283593,#5c6bc0);
+            color:#fff;
+            padding:18px 8%;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        header h2{
+            font-size:28px;
+        }
+
+        nav a{
+            color:#fff;
+            text-decoration:none;
+            margin-left:25px;
+            font-weight:500;
+        }
+
+        .hero{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:80px 8%;
+            background:linear-gradient(135deg,#3949ab,#7986cb);
+            color:#fff;
+            flex-wrap:wrap;
+        }
+
+        .hero-text{
+            flex:1;
+            min-width:320px;
+        }
+
+        .hero-text h1{
+            font-size:50px;
+            margin-bottom:20px;
+        }
+
+        .hero-text p{
+            font-size:18px;
+            line-height:30px;
+            margin-bottom:30px;
+        }
+
+        .btn{
+            display:inline-block;
+            background:#fff;
+            color:#3949ab;
+            padding:15px 35px;
+            border-radius:40px;
+            text-decoration:none;
+            font-weight:600;
+        }
+
+        .hero img{
+            width:460px;
+            max-width:100%;
+            border-radius:15px;
+        }
+
+        section{
+            padding:80px 8%;
+        }
+
+        .title{
+            text-align:center;
+            margin-bottom:50px;
+        }
+
+        .title h2{
+            color:#283593;
+            font-size:38px;
+        }
+
+        .grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:25px;
+        }
+
+        .card{
+            background:#fff;
+            border-radius:15px;
+            padding:30px;
+            box-shadow:0 8px 20px rgba(0,0,0,.08);
+            transition:.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-8px);
+        }
+
+        .card h3{
+            color:#3949ab;
+            margin-bottom:15px;
+        }
+
+        .doctor{
+            display:flex;
+            gap:40px;
+            align-items:center;
+            flex-wrap:wrap;
+        }
+
+        .doctor img{
+            width:340px;
+            border-radius:20px;
+        }
+
+        .doctor-content{
+            flex:1;
+        }
+
+        .doctor-content h2{
+            color:#283593;
+            margin-bottom:20px;
+        }
+
+        ul{
+            margin-top:20px;
+            padding-left:20px;
+        }
+
+        li{
+            margin-bottom:10px;
+        }
+
+        .cta{
+            background:#283593;
+            color:#fff;
+            text-align:center;
+            padding:70px 20px;
+        }
+
+        .cta h2{
+            font-size:36px;
+            margin-bottom:20px;
+        }
+
+        .cta a{
+            display:inline-block;
+            margin-top:20px;
+            background:#fff;
+            color:#283593;
+            padding:15px 35px;
+            text-decoration:none;
+            border-radius:40px;
+            font-weight:600;
+        }
+
+        footer{
+            background:#1a237e;
+            color:#fff;
+            text-align:center;
+            padding:20px;
+        }
+
+        @media(max-width:768px){
+
+            header{
+                flex-direction:column;
+            }
+
+            nav{
+                margin-top:15px;
+            }
+
+            .hero{
+                text-align:center;
+            }
+
+            .hero img{
+                margin-top:40px;
+            }
+
+            .doctor{
+                text-align:center;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<header>
+
+<h2>HospitalCare</h2>
+
+<nav>
+<a href="/">Home</a>
+<a href="{% url 'departments_app:departments_list' %}">Neurology</a>
+<a href="{% url 'doctors:doctors_list' %}">Doctors</a>
+<a href="{% url 'appointments:appointment_home' %}">Appointments</a>
+<a href="{% url 'contact:contact_view' %}">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Neurology Department</h1>
+
+<p>
+Providing advanced diagnosis and treatment for disorders of the brain,
+spinal cord, nerves, and muscles. Our experienced neurologists deliver
+personalized care using the latest medical technology.
+</p>
+
+<a href="#" class="btn">Book Appointment</a>
+
+</div>
+
+<img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=900" alt="Neurology">
+
+</section>
+
+<section>
+
+<div class="title">
+<h2>Our Neurology Services</h2>
+</div>
+
+<div class="grid">
+
+<div class="card">
+<h3>Stroke Management</h3>
+<p>
+Rapid diagnosis and treatment for ischemic and hemorrhagic stroke patients.
+</p>
+</div>
+
+<div class="card">
+<h3>Epilepsy Care</h3>
+<p>
+Comprehensive evaluation, EEG testing, and seizure management.
+</p>
+</div>
+
+<div class="card">
+<h3>Headache Clinic</h3>
+<p>
+Specialized treatment for migraine, chronic headaches, and facial pain.
+</p>
+</div>
+
+<div class="card">
+<h3>Movement Disorders</h3>
+<p>
+Expert care for Parkinson's disease, tremors, and other movement disorders.
+</p>
+</div>
+
+<div class="card">
+<h3>Neuromuscular Disorders</h3>
+<p>
+Diagnosis and treatment of nerve and muscle diseases.
+</p>
+</div>
+
+<div class="card">
+<h3>Memory Clinic</h3>
+<p>
+Assessment and treatment for dementia, Alzheimer's disease, and memory loss.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section style="background:#eef2ff;">
+
+<div class="title">
+<h2>Common Neurological Conditions</h2>
+</div>
+
+<div class="grid">
+
+<div class="card">Stroke</div>
+<div class="card">Migraine</div>
+<div class="card">Epilepsy</div>
+<div class="card">Parkinson's Disease</div>
+<div class="card">Multiple Sclerosis</div>
+<div class="card">Peripheral Neuropathy</div>
+<div class="card">Brain Tumors</div>
+<div class="card">Alzheimer's Disease</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="doctor">
+
+<img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=700" alt="Neurologist">
+
+<div class="doctor-content">
+
+<h2>Expert Neurology Specialists</h2>
+
+<p>
+Our neurologists combine advanced diagnostic tools with compassionate,
+patient-centered care to help diagnose and manage neurological disorders
+effectively.
+</p>
+
+<ul>
+<li>✔ MRI & CT Scan Evaluation</li>
+<li>✔ EEG & EMG Testing</li>
+<li>✔ Stroke Rehabilitation</li>
+<li>✔ Brain & Spine Consultation</li>
+<li>✔ Neurocritical Care</li>
+<li>✔ Personalized Treatment Plans</li>
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<h2>24×7 Emergency Neurology Care</h2>
+
+<p>
+Immediate expert care for stroke, seizures, head injuries, and neurological emergencies.
+</p>
+
+<a href="#">Contact Emergency</a>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 Hospital Management System | Neurology Department | All Rights Reserved
+</p>
+
+</footer>
+
+</body>
+</html>

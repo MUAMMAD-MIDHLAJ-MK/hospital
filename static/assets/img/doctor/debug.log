@@ -1,0 +1,8 @@
+[0709/115242.779:ERROR:angle_platform_impl.cc(47)] reset(615): Could not create additional swap chains or offscreen surfaces, HRESULT: 0x887A0001
+[0709/115242.779:ERROR:gl_surface_egl.cc(537)] EGL Driver message (Critical) eglCreateWindowSurface: Bad allocation.
+[0709/115242.779:ERROR:gl_surface_egl.cc(1057)] eglCreateWindowSurface failed with error EGL_BAD_ALLOC
+[0709/115242.779:ERROR:gles2_command_buffer_stub.cc(238)] ContextResult::kSurfaceFailure: Failed to create surface.
+[0709/124013.176:ERROR:angle_platform_impl.cc(47)] reset(615): Could not create additional swap chains or offscreen surfaces, HRESULT: 0x887A0001
+[0709/124013.177:ERROR:gl_surface_egl.cc(537)] EGL Driver message (Critical) eglCreateWindowSurface: Bad allocation.
+[0709/124013.178:ERROR:gl_surface_egl.cc(1057)] eglCreateWindowSurface failed with error EGL_BAD_ALLOC
+[0709/124013.178:ERROR:gles2_command_buffer_stub.cc(238)] ContextResult::kSurfaceFailure: Failed to create surface.

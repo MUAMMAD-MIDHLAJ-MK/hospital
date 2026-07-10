@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Departments</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f8fc;
+}
+
+header{
+    background:#0b5ed7;
+    color:#fff;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+header h2{
+    font-size:28px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-weight:500;
+}
+
+.hero{
+    background:linear-gradient(135deg,#0b5ed7,#3f8efc);
+    color:white;
+    text-align:center;
+    padding:70px 20px;
+}
+
+.hero h1{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+.departments{
+    padding:70px 8%;
+}
+
+.departments h2{
+    text-align:center;
+    color:#0b5ed7;
+    margin-bottom:50px;
+    font-size:40px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:18px;
+    text-align:center;
+    padding:35px;
+    text-decoration:none;
+    color:#333;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    background:#0b5ed7;
+    color:white;
+}
+
+.card i{
+    font-size:55px;
+    color:#0b5ed7;
+    margin-bottom:20px;
+}
+
+.card:hover i{
+    color:white;
+}
+
+.card h3{
+    margin-bottom:15px;
+}
+
+.card p{
+    line-height:25px;
+}
+
+footer{
+    background:#0b5ed7;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+}
+
+nav{
+    margin-top:15px;
+}
+
+.hero h1{
+    font-size:34px;
+}
+
+}
+
+    </style>
+
+</head>
+<body>
+
+<header>
+
+<h2>HospitalCare</h2>
+
+<nav>
+<a href="/">Home</a>
+<a href="{% url 'doctors:doctors_list' %}">Doctors</a>
+<a href="{% url 'appointments:appointment_home' %}">Appointment</a>
+<a href="{% url 'contact:contact_view' %}">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>Our Medical Departments</h1>
+
+<p>
+Choose a department to learn more about our specialized healthcare services.
+</p>
+
+</section>
+
+<section class="departments">
+
+<h2>Departments</h2>
+
+<div class="grid">
+
+<a href="{% url 'departments_app:neuro_list' %}" class="card">
+<i class="fa-solid fa-brain"></i>
+<h3>Neurology</h3>
+<p>Brain, spinal cord and nervous system care.</p>
+</a>
+
+<a href="{% url 'departments_app:eye_list' %}" class="card">
+<i class="fa-solid fa-eye"></i>
+<h3>Eye Care</h3>
+<p>Comprehensive eye examinations and treatment.</p>
+</a>
+
+<a href="{% url 'departments_app:cardiac_list' %}" class="card">
+<i class="fa-solid fa-heart-pulse"></i>
+<h3>Cardiac Care</h3>
+<p>Diagnosis and treatment for heart diseases.</p>
+</a>
+
+<a href="{% url 'departments_app:heart_list' %}" class="card">
+<i class="fa-solid fa-heart"></i>
+<h3>Heart Care</h3>
+<p>Advanced heart care and preventive cardiology.</p>
+</a>
+
+<a href="{% url 'departments_app:Osteoporosis_list' %}" class="card">
+<i class="fa-solid fa-bone"></i>
+<h3>Osteoporosis</h3>
+<p>Bone density testing and osteoporosis management.</p>
+</a>
+
+<a href="{% url 'departments_app:ent_list' %}" class="card">
+<i class="fa-solid fa-ear-listen"></i>
+<h3>ENT Care</h3>
+<p>Expert treatment for ear, nose and throat disorders.</p>
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Hospital Management System | All Rights Reserved</p>
+
+</footer>
+
+</body>
+</html>

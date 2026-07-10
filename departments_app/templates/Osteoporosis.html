@@ -1,0 +1,259 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Osteoporosis Care Center</title>
+
+    <link rel="stylesheet" href="{% static 'css/departments/osteoporosis.css' %}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<i class="fa-solid fa-bone"></i>
+<h2>Osteoporosis Care Center</h2>
+</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="{% url 'home:about_view' %}">About</a>
+<a href="#">Services</a>
+<a href="{% url 'doctors:doctors_list' %}">Doctors</a>
+<a href="{% url 'contact:contact_view' %}">Contact</a>
+</nav>
+
+</header>
+
+<!-- Hero -->
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Comprehensive Osteoporosis Care & Bone Health</h1>
+
+<p>
+Our osteoporosis specialists help prevent fractures, improve
+bone strength, and provide personalized treatment using
+advanced diagnostic technology and rehabilitation programs.
+</p>
+
+<button>Book Appointment</button>
+
+</div>
+
+<div class="hero-image">
+
+<img src="https://images.unsplash.com/photo-1584515933487-779824d29309?w=900" alt="Bone Care">
+
+</div>
+
+</section>
+
+<!-- Services -->
+
+<section class="services">
+
+<h2>Our Services</h2>
+
+<div class="service-container">
+
+<div class="service-card">
+
+<i class="fa-solid fa-x-ray"></i>
+
+<h3>Bone Density Scan</h3>
+
+<p>
+Advanced DEXA scan to measure bone mineral density
+and identify osteoporosis at an early stage.
+</p>
+
+</div>
+
+<div class="service-card">
+
+<i class="fa-solid fa-capsules"></i>
+
+<h3>Medication Therapy</h3>
+
+<p>
+Modern medications and supplements to strengthen bones
+and reduce fracture risks.
+</p>
+
+</div>
+
+<div class="service-card">
+
+<i class="fa-solid fa-dumbbell"></i>
+
+<h3>Physiotherapy</h3>
+
+<p>
+Exercise programs to improve posture, mobility,
+balance and muscle strength.
+</p>
+
+</div>
+
+<div class="service-card">
+
+<i class="fa-solid fa-apple-whole"></i>
+
+<h3>Nutrition Advice</h3>
+
+<p>
+Diet plans rich in calcium and Vitamin D
+for maintaining healthy bones.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Doctors -->
+
+<section class="doctors">
+
+<h2>Meet Our Specialists</h2>
+
+<div class="doctor-grid">
+
+<div class="doctor-card">
+
+<img src="https://randomuser.me/api/portraits/women/60.jpg">
+
+<h3>Dr. Emily Parker</h3>
+
+<p>Orthopedic Specialist</p>
+
+</div>
+
+<div class="doctor-card">
+
+<img src="https://randomuser.me/api/portraits/men/50.jpg">
+
+<h3>Dr. Michael James</h3>
+
+<p>Bone Health Consultant</p>
+
+</div>
+
+<div class="doctor-card">
+
+<img src="https://randomuser.me/api/portraits/women/72.jpg">
+
+<h3>Dr. Sophia Wilson</h3>
+
+<p>Physiotherapist</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Symptoms -->
+
+<section class="symptoms">
+
+<h2>Common Symptoms</h2>
+
+<div class="symptom-grid">
+
+<div class="symptom">
+<i class="fa-solid fa-circle-check"></i>
+<p>Frequent Bone Fractures</p>
+</div>
+
+<div class="symptom">
+<i class="fa-solid fa-circle-check"></i>
+<p>Back Pain</p>
+</div>
+
+<div class="symptom">
+<i class="fa-solid fa-circle-check"></i>
+<p>Loss of Height</p>
+</div>
+
+<div class="symptom">
+<i class="fa-solid fa-circle-check"></i>
+<p>Poor Posture</p>
+</div>
+
+<div class="symptom">
+<i class="fa-solid fa-circle-check"></i>
+<p>Weak Bones</p>
+</div>
+
+<div class="symptom">
+<i class="fa-solid fa-circle-check"></i>
+<p>Joint Stiffness</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Statistics -->
+
+<section class="stats">
+
+<div class="stat">
+<h2>20+</h2>
+<p>Years Experience</p>
+</div>
+
+<div class="stat">
+<h2>6000+</h2>
+<p>Patients Treated</p>
+</div>
+
+<div class="stat">
+<h2>98%</h2>
+<p>Patient Satisfaction</p>
+</div>
+
+<div class="stat">
+<h2>24/7</h2>
+<p>Support</p>
+</div>
+
+</section>
+
+<!-- CTA -->
+
+<section class="cta">
+
+<h2>Protect Your Bone Health Today</h2>
+
+<p>
+Early diagnosis and treatment can reduce the risk of fractures
+and improve your quality of life.
+</p>
+
+<button>Schedule Consultation</button>
+
+</section>
+
+<footer>
+
+<p>© 2026 Osteoporosis Care Center | Hospital Management System</p>
+
+</footer>
+
+</body>
+</html>

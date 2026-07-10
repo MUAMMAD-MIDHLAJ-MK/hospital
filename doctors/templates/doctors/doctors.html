@@ -1,0 +1,698 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Our Doctors | LifeCare Hospital</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link rel="stylesheet"
+          href="{% static 'css/doctors.css' %}">
+
+</head>
+
+<body>
+
+<!-- ==========================
+        Navbar
+========================== -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+
+<div class="container">
+
+<a class="navbar-brand fw-bold"
+href="/">
+
+LifeCare Hospital
+
+</a>
+
+<button
+class="navbar-toggler"
+data-bs-toggle="collapse"
+data-bs-target="#menu">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse"
+id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a href="/" class="nav-link">Home</a>
+</li>
+
+<li class="nav-item">
+<a href="{% url 'home:about_view' %}" class="nav-link">About</a>
+</li>
+
+<li class="nav-item">
+<a href="{% url 'doctors:doctors_list' %}" class="nav-link active">Doctors</a>
+</li>
+
+<li class="nav-item">
+<a href="{% url 'appointments:appointment_home' %}" class="nav-link">Appointment</a>
+</li>
+
+<li class="nav-item">
+<a href="{% url 'contact:contact_view' %}" class="nav-link">Contact</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- ==========================
+        Hero
+========================== -->
+
+<section class="doctor-hero">
+
+<div class="container">
+
+<div class="row align-items-center">
+
+<div class="col-lg-6">
+
+<h1>
+
+Meet Our Expert Doctors
+
+</h1>
+
+<p>
+
+Our experienced specialists provide compassionate,
+personalized healthcare using advanced medical technology.
+
+</p>
+
+<a href="{% url 'appointments:book_appointment' %}"
+class="btn btn-light btn-lg">
+
+Book Appointment
+
+</a>
+
+</div>
+
+<div class="col-lg-6 text-center">
+
+<img
+src="{% static 'assets/img/doctor/docbanner.png' %}"
+class="img-fluid"
+alt="Doctors">
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================
+      Doctors
+========================== -->
+
+<section class="doctor-section">
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<h2>
+
+Our Medical Specialists
+
+</h2>
+
+<p>
+
+Experienced professionals committed to your health.
+
+</p>
+
+</div>
+
+<div class="row">
+
+<!-- Doctor 1 -->
+
+<div class="col-lg-4 col-md-6 mb-4">
+
+<div class="doctor-card">
+
+<img
+src="{% static 'assets/img/doctor/anita.png' %}"
+  width="200px",height="200px" alt="Doctor">
+
+<div class="doctor-info">
+
+<h4>
+
+Dr. Anita 
+
+</h4>
+
+<span>
+
+Cardiologist
+
+</span>
+
+<p>
+
+15+ Years Experience in
+Cardiology and Heart Surgery.
+
+</p>
+
+<div class="doctor-icons">
+
+<a href="#"><i class="fab fa-facebook-f"></i></a>
+
+<a href="#"><i class="fab fa-instagram"></i></a>
+
+<a href="#"><i class="fab fa-linkedin"></i></a>
+
+</div>
+
+<a href="{% url 'appointments:book_appointment' %}"
+class="btn btn-primary mt-3">
+
+Book Appointment
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Doctor 2 -->
+
+<div class="col-lg-4 col-md-6 mb-4">
+
+<div class="doctor-card">
+
+<img
+src="{% static 'assets/img/doctor/Sophia-Bennett.jpg' %}"  width="200px" height="200px"
+alt="Doctor">
+
+<div class="doctor-info">
+
+<h4>
+
+Dr. Sophia Bennett
+
+</h4>
+
+<span>
+
+Neurologist
+
+</span>
+
+<p>
+
+Expert in treating neurological
+disorders and brain conditions.
+
+</p>
+
+<div class="doctor-icons">
+
+<a href="#"><i class="fab fa-facebook-f"></i></a>
+
+<a href="#"><i class="fab fa-instagram"></i></a>
+
+<a href="#"><i class="fab fa-linkedin"></i></a>
+
+</div>
+
+<a href="{% url 'appointments:book_appointment' %}"
+class="btn btn-primary mt-3">
+
+Book Appointment
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Doctor 3 -->
+
+<div class="col-lg-4 col-md-6 mb-4">
+
+<div class="doctor-card">
+
+<img
+src="{% static 'assets/img/doctor/Daniel-Thomas.jpg' %}"  width="200px" height="200px"
+alt="Doctor">
+
+<div class="doctor-info">
+
+<h4>
+
+Dr. Daniel Thomas
+
+</h4>
+
+<span>
+
+Eye Specialist
+
+</span>
+
+<p>
+
+Advanced Cataract,
+LASIK and Retina Specialist.
+
+</p>
+
+<div class="doctor-icons">
+
+<a href="#"><i class="fab fa-facebook-f"></i></a>
+
+<a href="#"><i class="fab fa-instagram"></i></a>
+
+<a href="#"><i class="fab fa-linkedin"></i></a>
+
+</div>
+
+<a href="{% url 'appointments:book_appointment' %}"
+class="btn btn-primary mt-3">
+
+Book Appointment
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+<!-- ==========================================
+            More Specialist Doctors
+=========================================== -->
+
+<section class="py-5 bg-light">
+
+<div class="container">
+
+<div class="row">
+
+<!-- Doctor 4 -->
+
+<div class="col-lg-4 col-md-6 mb-4">
+
+<div class="doctor-card">
+
+<img src="{% static 'assets/img/doctor/Dr_vineeth_a.jpg' %}" width="200px" height="200px" alt="Doctor">
+
+<div class="doctor-info">
+
+<h4>Dr. Benjamin Clark</h4>
+
+<span>ENT Specialist</span>
+
+<p>
+Specialist in ear, nose and throat disorders with over 12 years of experience.
+</p>
+
+<a href="{% url 'appointments:book_appointment' %}" class="btn btn-primary">
+Book Appointment
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Doctor 5 -->
+
+<div class="col-lg-4 col-md-6 mb-4">
+
+<div class="doctor-card">
+
+<img src="{% static 'assets/img/doctor/emma.jpg' %}"  width="200px" height="200px" alt="Doctor">
+
+<div class="doctor-info">
+
+<h4>Dr. Emma Lewis</h4>
+
+<span>Gynecologist</span>
+
+<p>
+Women's health specialist providing complete maternity care.
+</p>
+
+<a href="{% url 'appointments:book_appointment' %}" class="btn btn-primary">
+Book Appointment
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Doctor 6 -->
+
+<div class="col-lg-4 col-md-6 mb-4">
+
+<div class="doctor-card">
+
+<img src="{% static 'assets/img/doctor/willian.jpg' %}"  width="200px",height="200px"  alt="Doctor">
+
+<div class="doctor-info">
+
+<h4>Dr. William Harris</h4>
+
+<span>Orthopedic Surgeon</span>
+
+<p>
+Expert in joint replacement, fractures and sports injuries.
+</p>
+
+<a href="{% url 'appointments:book_appointment' %}" class="btn btn-primary">
+Book Appointment
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+            Hospital Statistics
+=========================================== -->
+
+<section class="statistics">
+
+<div class="container">
+
+<div class="row text-center">
+
+<div class="col-md-3">
+
+<h2>120+</h2>
+
+<p>Expert Doctors</p>
+
+</div>
+
+<div class="col-md-3">
+
+<h2>50,000+</h2>
+
+<p>Happy Patients</p>
+
+</div>
+
+<div class="col-md-3">
+
+<h2>25+</h2>
+
+<p>Medical Departments</p>
+
+</div>
+
+<div class="col-md-3">
+
+<h2>24×7</h2>
+
+<p>Emergency Care</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+            Testimonials
+=========================================== -->
+
+<section class="testimonial-section">
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<h2>Patient Testimonials</h2>
+
+<p>What our patients say about us.</p>
+
+</div>
+
+<div class="row">
+
+<div class="col-lg-4">
+
+<div class="testimonial-card">
+
+<p>
+
+★★★★★
+
+</p>
+
+<p>
+
+"The doctors were extremely professional and caring.
+Excellent treatment and friendly staff."
+
+</p>
+
+<h5>
+
+— Rahul Nair
+
+</h5>
+
+</div>
+
+</div>
+
+<div class="col-lg-4">
+
+<div class="testimonial-card">
+
+<p>
+
+★★★★★
+
+</p>
+
+<p>
+
+"Modern facilities and experienced specialists.
+Highly recommended."
+
+</p>
+
+<h5>
+
+— Anjali Thomas
+
+</h5>
+
+</div>
+
+</div>
+
+<div class="col-lg-4">
+
+<div class="testimonial-card">
+
+<p>
+
+★★★★★
+
+</p>
+
+<p>
+
+"Quick appointment booking and outstanding patient care."
+
+</p>
+
+<h5>
+
+— Mohammed Asif
+
+</h5>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+            Call To Action
+=========================================== -->
+
+<section class="doctor-cta">
+
+<div class="container text-center">
+
+<h2>
+
+Need Medical Assistance?
+
+</h2>
+
+<p>
+
+Book an appointment with one of our experienced specialists today.
+
+</p>
+
+<a href="/appointments/" class="btn btn-light btn-lg">
+
+Book Appointment
+
+</a>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+                Footer
+=========================================== -->
+
+<footer>
+
+<div class="container">
+
+<div class="row">
+
+<div class="col-lg-4">
+
+<h4>LifeCare Hospital</h4>
+
+<p>
+
+Providing quality healthcare with modern medical technology
+and experienced specialists.
+
+</p>
+
+</div>
+
+<div class="col-lg-4">
+
+<h4>Departments</h4>
+
+<ul>
+
+<li>Cardiology</li>
+
+<li>Neurology</li>
+
+<li>Eye Care</li>
+
+<li>ENT</li>
+
+<li>Orthopedics</li>
+
+</ul>
+
+</div>
+
+<div class="col-lg-4">
+
+<h4>Contact</h4>
+
+<p>
+
+📍 Medical College Road, Calicut
+
+</p>
+
+<p>
+
+📞 +91 98765 43210
+
+</p>
+
+<p>
+
+✉ info@lifecarehospital.com
+
+</p>
+
+</div>
+
+</div>
+
+<hr>
+
+<div class="text-center">
+
+<p>
+
+© 2026 LifeCare Hospital. All Rights Reserved.
+
+</p>
+
+</div>
+
+</div>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="{% static 'js/doctors.js' %}"></script>
+
+</body>
+</html>
+
+</section>

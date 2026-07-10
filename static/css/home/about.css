@@ -1,0 +1,213 @@
+/* ===========================
+   Google Font
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f8fbff;
+    color:#333;
+    line-height:1.7;
+}
+
+/* ===========================
+   Navbar
+=========================== */
+
+.navbar{
+    padding:15px 0;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.navbar-brand{
+    font-size:28px;
+    font-weight:700;
+}
+
+.nav-link{
+    margin-left:15px;
+    font-weight:500;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:#ffd54f !important;
+}
+
+/* ===========================
+   Hero
+=========================== */
+
+.bg-primary{
+    background:linear-gradient(135deg,#0d6efd,#4da3ff)!important;
+}
+
+.bg-primary h1{
+    font-size:55px;
+    font-weight:700;
+}
+
+.bg-primary p{
+    font-size:20px;
+    margin-top:15px;
+}
+
+/* ===========================
+   About Section
+=========================== */
+
+section{
+    padding:80px 0;
+}
+
+section img{
+    border-radius:20px;
+    transition:.4s;
+}
+
+section img:hover{
+    transform:scale(1.03);
+}
+
+h2{
+    font-size:40px;
+    font-weight:700;
+    color:#0d6efd;
+}
+
+.text-primary{
+    font-weight:700;
+}
+
+/* ===========================
+   Statistics
+=========================== */
+
+h3{
+    font-size:36px;
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+.col-6 p{
+    color:#666;
+}
+
+/* ===========================
+   Mission Cards
+=========================== */
+
+.card{
+    border-radius:20px;
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 35px rgba(0,0,0,.15)!important;
+}
+
+.card i{
+    margin-bottom:20px;
+}
+
+.card h4{
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+/* ===========================
+   Footer
+=========================== */
+
+footer{
+    background:#1d1d1d;
+}
+
+footer p{
+    margin:0;
+    font-size:16px;
+}
+
+/* ===========================
+   Buttons
+=========================== */
+
+.btn-primary{
+    border-radius:40px;
+    padding:12px 35px;
+    transition:.3s;
+}
+
+.btn-primary:hover{
+    transform:translateY(-3px);
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:992px){
+
+    .bg-primary h1{
+        font-size:42px;
+    }
+
+    h2{
+        font-size:32px;
+        margin-top:30px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .bg-primary h1{
+        font-size:34px;
+    }
+
+    .bg-primary p{
+        font-size:18px;
+    }
+
+    h2{
+        text-align:center;
+    }
+
+    .col-6{
+        text-align:center;
+        margin-bottom:20px;
+    }
+
+}
+
+@media(max-width:576px){
+
+    .navbar-brand{
+        font-size:22px;
+    }
+
+    .bg-primary h1{
+        font-size:28px;
+    }
+
+    h2{
+        font-size:28px;
+    }
+
+    h3{
+        font-size:28px;
+    }
+
+    .card{
+        margin-bottom:25px;
+    }
+
+}
